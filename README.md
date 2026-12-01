@@ -271,3 +271,8 @@ Goals:
 - `core/visualizer.py` — overlay. Both methods produce the same visual.
 - `eval/benchmark.py` — method-agnostic benchmark. A `--method` flag is added once Method 2 is ready.
 - `eval/plot_results.py` — method-agnostic figure generation. It runs the same way with `--label "Method 2 ..."`.
+
+## License
+
+This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
+YOLOv8 is AGPL-3.0, so this code is AGPL-3.0 as well.
