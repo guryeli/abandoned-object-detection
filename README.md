@@ -57,7 +57,7 @@ On the first run:
 Run it from **macOS Terminal or iTerm**, not from the Cursor/IDE terminal (for camera permission):
 
 ```bash
-cd "/Users/enesguryeli/Downloads/Yüksek Lisans Tez/PythonArastirmalar/TerkEdilmisNesne"
+# From the repository root. The shared venv, if you use one, sits one directory up.
 source ../venv/bin/activate
 
 python live_webcam.py \
@@ -276,3 +276,5 @@ Goals:
 
 This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
 YOLOv8 is AGPL-3.0, so this code is AGPL-3.0 as well.
+
+The videos under `data/` are the third-party ABODA dataset. They are not covered by this AGPL license. Copyright remains with their owners. Download them from [kevinlin311tw/ABODA](https://github.com/kevinlin311tw/ABODA).
