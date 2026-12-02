@@ -272,9 +272,28 @@ Goals:
 - `eval/benchmark.py` — method-agnostic benchmark. A `--method` flag is added once Method 2 is ready.
 - `eval/plot_results.py` — method-agnostic figure generation. It runs the same way with `--label "Method 2 ..."`.
 
+## Data
+
+The datasets are **not** included in this repository. Download them from the original source and place them as shown:
+
+- ABODA (video1.avi … video11.avi): https://github.com/kevinlin311tw/ABODA → `data/videos/`
+- `data/ground_truth.csv` (kept in the repository) lists the videos used in the benchmark.
+
+Each dataset remains subject to its own license and terms of use.
+
+## Citation
+
+If you use this code, please cite the software archive:
+
+> Güryeli, M. E., & Deniz, C. (2026). *Realtime Surveillance: Source code for face, weapon, abandoned object and crowd anomaly detection* (Version 1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24743273
+
+This code was developed as part of the master's thesis of M. E. Güryeli at Aydın Adnan Menderes University, supervised by Assoc. Prof. Dr. Coşkun Deniz. A `CITATION.cff` file is provided ("Cite this repository" on GitHub).
+
+**Related repositories** — integrated application: [realtime-surveillance](https://github.com/guryeli/realtime-surveillance) · components: [face-detection](https://github.com/guryeli/face-detection), [face-matching](https://github.com/guryeli/face-matching), [weapon-detection](https://github.com/guryeli/weapon-detection), [abandoned-object-detection](https://github.com/guryeli/abandoned-object-detection), [crowd-anomaly-detection](https://github.com/guryeli/crowd-anomaly-detection).
+
 ## License
 
 This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
 YOLOv8 is AGPL-3.0, so this code is AGPL-3.0 as well.
 
-The videos under `data/` are the third-party ABODA dataset. They are not covered by this AGPL license. Copyright remains with their owners. Download them from [kevinlin311tw/ABODA](https://github.com/kevinlin311tw/ABODA).
+The ABODA videos are not distributed with this repository and are not covered by this license (see **Data**).
